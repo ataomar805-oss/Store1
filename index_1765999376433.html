@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyNoon Store - Final Version</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- ==========================
+     NAVBAR
+========================== -->
+<header>
+  <nav class="navbar">
+    <div class="logo">MyNoon</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#featured">Featured</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#cart">Cart</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="cart-icon">
+      <span id="cart-count">0</span> 🛒
+    </div>
+  </nav>
+</header>
+
+<!-- ==========================
+     HERO SECTION
+========================== -->
+<section id="home" class="section home-section">
+  <div class="hero-container">
+    <div class="hero-text">
+      <h1>Welcome to MyNoon Store</h1>
+      <p>Discover top deals and exclusive offers on your favorite products.</p>
+      <button class="shop-now">Shop Now</button>
+    </div>
+    <div class="hero-image-small">
+      <img src="https://images.pexels.com/photos/298864/pexels-photo-298864.jpeg" alt="Hero Small Image">
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     FEATURED PRODUCTS
+========================== -->
+<section id="featured" class="section featured-section">
+  <h2>Featured Products</h2>
+  <div class="featured-slider">
+    <div class="slide"><img src="https://images.pexels.com/photos/715688/pexels-photo-715688.jpeg" alt="Featured Product 1"></div>
+    <div class="slide"><img src="https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg" alt="Featured Product 2"></div>
+    <div class="slide"><img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg" alt="Featured Product 3"></div>
+    <div class="slide"><img src="https://images.pexels.com/photos/5082589/pexels-photo-5082589.jpeg" alt="Featured Product 4"></div>
+    <div class="slide"><img src="https://images.pexels.com/photos/3807699/pexels-photo-3807699.jpeg" alt="Featured Product 5"></div>
+  </div>
+</section>
+
+<!-- ==========================
+     CATEGORIES
+========================== -->
+<section id="categories" class="section categories-section">
+  <h2>Shop by Category</h2>
+  <div class="categories-grid">
+    <div class="category-item">
+      <img src="https://images.pexels.com/photos/844124/pexels-photo-844124.jpeg" alt="Electronics">
+      <h3>Electronics</h3>
+    </div>
+    <div class="category-item">
+      <img src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg" alt="Fashion">
+      <h3>Fashion</h3>
+    </div>
+    <div class="category-item">
+      <img src="https://images.pexels.com/photos/40578/medical-appointment-healthcare-medical-insurance-40578.jpeg" alt="Home Goods">
+      <h3>Home Goods</h3>
+    </div>
+    <div class="category-item">
+      <img src="https://images.pexels.com/photos/341969/pexels-photo-341969.jpeg" alt="Beauty Products">
+      <h3>Beauty</h3>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     OFFERS
+========================== -->
+<section id="offers" class="section offers-section">
+  <h2>Current Offers</h2>
+  <div class="offers-grid">
+    <div class="offer-item">
+      <img src="https://images.pexels.com/photos/3945662/pexels-photo-3945662.jpeg" alt="Discount 20%">
+      <h3>Discount 20%</h3>
+    </div>
+    <div class="offer-item">
+      <img src="https://images.pexels.com/photos/2988648/pexels-photo-2988648.jpeg" alt="Buy 1 Get 1">
+      <h3>Buy 1 Get 1</h3>
+    </div>
+    <div class="offer-item">
+      <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg" alt="Flash Sale">
+      <h3>Flash Sale</h3>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     PRODUCTS
+========================== -->
+<section id="products" class="section products-section">
+  <h2>All Products</h2>
+  
+  <div class="products-grid">
+    <div class="product-item" data-category="electronics">
+      <img src="https://images.pexels.com/photos/5077045/pexels-photo-5077045.jpeg" alt="Smartphone">
+      <h3>Smartphone</h3>
+      <p class="price">$299.99</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product-item" data-category="fashion">
+      <img src="https://images.pexels.com/photos/2988637/pexels-photo-2988637.jpeg" alt="Stylish Jacket">
+      <h3>Stylish Jacket</h3>
+      <p class="price">$79.99</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product-item" data-category="home">
+      <img src="https://images.pexels.com/photos/276551/pexels-photo-276551.jpeg" alt="Kitchen Set">
+      <h3>Kitchen Set</h3>
+      <p class="price">$59.99</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product-item" data-category="beauty">
+      <img src="https://images.pexels.com/photos/4128958/pexels-photo-4128958.jpeg" alt="Beauty Kit">
+      <h3>Beauty Kit</h3>
+      <p class="price">$39.99</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     CART
+========================== -->
+<section id="cart" class="section cart-section">
+  <h2>Your Cart</h2>
+  <div class="cart-items">
+    <!-- Items added dynamically via JS -->
+  </div>
+  <div class="cart-total">
+    <h3>Total: $<span id="total-price">0.00</span></h3>
+    <button class="checkout">Checkout</button>
+  </div>
+</section>
+
+<!-- ==========================
+     CONTACT
+========================== -->
+<section id="contact" class="section contact-section">
+  <h2>Contact Us</h2>
+  <p>Have questions? Reach out and we'll get back to you as soon as possible.</p>
+  <div class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </div>
+  <div class="contact-image">
+    <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg" alt="Customer Support" />
+  </div>
+</section>
+
+<!-- ==========================
+     FOOTER
+========================== -->
+<footer>
+  <div class="footer-content">
+    <p>&copy; 2025 programmed by omar ata. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#home">Home</a> |
+      <a href="#featured">Featured</a> |
+      <a href="#categories">Categories</a> |
+      <a href="#offers">Offers</a> |
+      <a href="#products">Products</a> |
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="social-icons">
+      <a href="#"><img src="https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg" alt="Facebook" width="30"></a>
+      <a href="#"><img src="https://images.pexels.com/photos/267399/pexels-photo-267399.jpeg" alt="Twitter" width="30"></a>
+      <a href="#"><img src="https://images.pexels.com/photos/267394/pexels-photo-267394.jpeg" alt="Instagram" width="30"></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
